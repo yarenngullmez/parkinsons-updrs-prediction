@@ -1,0 +1,4 @@
+Senaryo,EgitimN,MAE,RMSE,R2
+S1: Hasta 1 (keyfi),149,12.064,14.226,-2.018
+S2: Hasta 7 (en temsili),161,8.0,9.904,-0.463
+S3: Hasta 36 (en aykırı),129,7.158,8.403,-0.053

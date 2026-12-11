@@ -1,0 +1,22 @@
+{
+  "motor_UPDRS": {
+    "egitim_hasta": 1,
+    "egitim_n": 149,
+    "test_hasta_n": 41,
+    "test_kayit_n": 5726,
+    "en_iyi_model": "Ridge",
+    "test_MAE": 11.389637516947086,
+    "test_RMSE": 13.636046347544564,
+    "test_R2": -1.8779965085069956
+  },
+  "total_UPDRS": {
+    "egitim_hasta": 1,
+    "egitim_n": 149,
+    "test_hasta_n": 41,
+    "test_kayit_n": 5726,
+    "en_iyi_model": "Ridge",
+    "test_MAE": 13.918417525859981,
+    "test_RMSE": 16.535807447610768,
+    "test_R2": -1.4120173363139052
+  }
+}

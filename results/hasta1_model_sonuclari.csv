@@ -1,0 +1,9 @@
+hedef,model,train_mae,test_mae,test_rmse,test_r2
+motor_UPDRS,Ridge,0.3061,11.3896,13.636,-1.878
+motor_UPDRS,ElasticNet,0.3564,11.5725,13.803,-1.9489
+motor_UPDRS,RandomForest,0.0117,11.629,13.8761,-1.9802
+motor_UPDRS,HistGradientBoosting,0.0853,11.6148,13.8553,-1.9713
+total_UPDRS,Ridge,0.1801,13.9184,16.5358,-1.412
+total_UPDRS,ElasticNet,0.273,13.9933,16.5867,-1.4269
+total_UPDRS,RandomForest,0.0175,14.0302,16.6292,-1.4393
+total_UPDRS,HistGradientBoosting,0.1221,13.9921,16.569,-1.4217

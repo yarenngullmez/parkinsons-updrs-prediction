@@ -1,0 +1,65 @@
+{
+  "n_patients": 42,
+  "best_model": "RandomForest",
+  "best_feature_set": "only_demo",
+  "best_MAE": 2.0499,
+  "best_RMSE": 2.4921,
+  "best_R2": -5.6463,
+  "global_avg_MAE": 2.6532,
+  "global_avg_RMSE": 3.0618,
+  "global_avg_R2": -63.0506,
+  "best_5_patients": [
+    {
+      "subject#": 18,
+      "MAE": 0.2729,
+      "R2": -0.7842
+    },
+    {
+      "subject#": 16,
+      "MAE": 0.5749,
+      "R2": -1.0414
+    },
+    {
+      "subject#": 19,
+      "MAE": 0.7856,
+      "R2": 0.0833
+    },
+    {
+      "subject#": 20,
+      "MAE": 0.8286,
+      "R2": -2.8921
+    },
+    {
+      "subject#": 38,
+      "MAE": 0.9074,
+      "R2": -4.6702
+    }
+  ],
+  "worst_5_patients": [
+    {
+      "subject#": 32,
+      "MAE": 4.8534,
+      "R2": -24.9717
+    },
+    {
+      "subject#": 13,
+      "MAE": 4.9232,
+      "R2": -2.4164
+    },
+    {
+      "subject#": 21,
+      "MAE": 5.0127,
+      "R2": -0.88
+    },
+    {
+      "subject#": 17,
+      "MAE": 6.095,
+      "R2": -3.3737
+    },
+    {
+      "subject#": 31,
+      "MAE": 7.8026,
+      "R2": -4.9891
+    }
+  ]
+}

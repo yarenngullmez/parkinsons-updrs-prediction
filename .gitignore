@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# script outputs
+src/*.png
+src/*.csv
+src/*.json
